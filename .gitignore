@@ -1,0 +1,39 @@
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Cache files
+cache_v2/
+.cache/
+
+# Hidden test answers - do not publish
+combined_Room*.csv
+test_waste_flags.csv
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+
+# Temporary files
+*.log
+*.tmp
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Model artifacts (uncomment if not publishing models)
+# *.pkl
+# *.joblib

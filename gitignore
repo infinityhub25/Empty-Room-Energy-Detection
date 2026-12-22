@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+cache_v2/
+.DS_Store
+# hidden test answers - do not publish
+combined_Room*.csv
