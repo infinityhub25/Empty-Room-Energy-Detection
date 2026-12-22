@@ -113,8 +113,7 @@ The ensemble beat the 5-feature baseline by about 0.02 Macro-F1. GRU and LSTM di
 ├── waste_by_room_week.csv      # Estimated waste per room and week
 ├── model_metrics.csv           # Scores for every model
 ├── evaluation_plots.png        # Confusion matrix, ROC, PR and calibration curves
-├── requirements.txt            # Dashboard dependencies
-└── requirements-train.txt      # Notebook dependencies
+├── requirements.txt            # Notebook & Dashboard dependencies
 ```
 
 ## HOW TO RUN
@@ -128,9 +127,6 @@ python -m venv .venv
 # run the dashboard
 pip install -r requirements.txt
 streamlit run app.py
-
-# or run the notebook
-pip install -r requirements-train.txt
 ```
 
 Open `final_v2.ipynb` and run all cells. The first run trains every model and takes a while. Results are saved in `cache_v2/`, so later runs are fast. Delete that folder to retrain.
